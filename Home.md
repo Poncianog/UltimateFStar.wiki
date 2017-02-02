@@ -1,0 +1,1 @@
+I've finished with my two player sprites, and added an animation to both of them which includes a jab animation. I also created multiple maps so players can choose their terrains to fight in.
